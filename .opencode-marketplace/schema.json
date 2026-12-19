@@ -53,6 +53,14 @@
           "type": "array",
           "items": { "type": "string" }
         },
+        "capabilities": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          }
+        },
         "homepage": { "$ref": "#/$defs/httpsUrl" },
         "repository": { "$ref": "#/$defs/httpsUrl" },
         "icon": { "$ref": "#/$defs/httpsUrl" },

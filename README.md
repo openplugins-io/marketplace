@@ -75,8 +75,11 @@ Plugin entry:
 - Exactly one of: `source` (string passed to `opencode plugin add`) or
   `manualInstallUrl` (HTTPS URL)
 - Optional: `displayName`, `description`, `version`, `author`, `category`,
-  `tags` (string array), `homepage`, `repository`, `icon`, `screenshots` (array
-  of HTTPS URLs)
+  `tags` (string array), `capabilities` (unique array of capability ids such as
+  `server-write` or `network`), `homepage`, `repository`, `icon`, `screenshots`
+  (array of HTTPS URLs). `capabilities` populates the pre-install confirmation
+  dialog; OpenCode still verifies the installed package's `plugin.toml` before
+  enabling it.
 
 Manifests are capped at 1 MiB; unknown fields are ignored for forward
 compatibility; invalid entries are skipped with a warning while valid entries
@@ -97,6 +100,7 @@ Example:
       "description": "Formats things the Acme way.",
       "source": "github:acme/opencode-acme-formatter",
       "tags": ["formatting"],
+      "capabilities": ["network"],
       "repository": "https://github.com/acme/opencode-acme-formatter"
     }
   ]
