@@ -22,6 +22,7 @@ below.
 | iOS Simulator | `opencode plugin add github:openplugins-io/opencode-ios-simulator` |
 | OpenCode Go Usage | `opencode plugin add github:openplugins-io/opencode-go-usage` |
 | Discord Presence | `opencode plugin add github:openplugins-io/opencode-discord-status` |
+| HTB MCP | `opencode plugin add github:openplugins-io/htb-mcp` |
 | OpenPlugins Marketplace | `opencode plugin add github:openplugins-io/opencode-marketplace` |
 
 You can also install any listed `source` directly with `opencode plugin add`.

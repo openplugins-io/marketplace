@@ -66,6 +66,17 @@
       "repository": "https://github.com/openplugins-io/opencode-discord-status"
     },
     {
+      "name": "htb-mcp",
+      "displayName": "HTB MCP",
+      "description": "MCP server for Hack The Box: machines, VPN, challenges, Sherlocks, and flags.",
+      "source": "github:openplugins-io/htb-mcp",
+      "version": "0.3.0",
+      "category": "integrations",
+      "tags": ["hackthebox", "htb", "mcp", "vpn"],
+      "capabilities": ["process", "network"],
+      "repository": "https://github.com/openplugins-io/htb-mcp"
+    },
+    {
       "name": "openplugins-marketplace",
       "displayName": "OpenPlugins Marketplace",
       "description": "Browse and install OpenCode plugins from added marketplaces inside OpenCode Desktop.",
