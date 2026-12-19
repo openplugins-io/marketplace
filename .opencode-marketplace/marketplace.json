@@ -33,6 +33,17 @@
       "repository": "https://github.com/openplugins-io/opencode-claude-memory"
     },
     {
+      "name": "opencode-computer-use",
+      "displayName": "Computer Use",
+      "description": "Background-first macOS computer use for OpenCode Desktop with a self-contained Swift helper.",
+      "source": "github:openplugins-io/opencode-computer-use",
+      "version": "0.1.0",
+      "category": "automation",
+      "tags": ["computer-use", "macos", "automation", "accessibility", "desktop"],
+      "capabilities": ["server-write"],
+      "repository": "https://github.com/openplugins-io/opencode-computer-use"
+    },
+    {
       "name": "opencode-ios-simulator",
       "displayName": "iOS Simulator",
       "description": "Claude-style iOS Simulator and Android emulator pane for OpenCode Desktop.",

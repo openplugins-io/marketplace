@@ -19,6 +19,7 @@ below.
 | --- | --- |
 | Autocompact | `opencode plugin add github:openplugins-io/opencode-autocompact` |
 | Claude Memory | `opencode plugin add github:openplugins-io/opencode-claude-memory` |
+| Computer Use | `opencode plugin add github:openplugins-io/opencode-computer-use` |
 | iOS Simulator | `opencode plugin add github:openplugins-io/opencode-ios-simulator` |
 | OpenCode Go Usage | `opencode plugin add github:openplugins-io/opencode-go-usage` |
 | Discord Presence | `opencode plugin add github:openplugins-io/opencode-discord-status` |
