@@ -58,9 +58,11 @@
       "name": "opencode-discord-status",
       "displayName": "Discord Presence",
       "description": "Discord Rich Presence for OpenCode V2: project, model, tokens, and cost, read locally from OpenCode's SQLite database.",
-      "manualInstallUrl": "https://github.com/openplugins-io/opencode-discord-status#readme",
+      "source": "github:openplugins-io/opencode-discord-status",
+      "version": "1.2.0",
       "category": "integrations",
       "tags": ["discord", "presence"],
+      "capabilities": ["server-write"],
       "repository": "https://github.com/openplugins-io/opencode-discord-status"
     },
     {
