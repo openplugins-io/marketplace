@@ -78,10 +78,21 @@ Plugin entry:
   `manualInstallUrl` (HTTPS URL)
 - Optional: `displayName`, `description`, `version`, `author`, `category`,
   `tags` (string array), `capabilities` (unique array of capability ids such as
-  `server-write` or `network`), `homepage`, `repository`, `icon`, `screenshots`
-  (array of HTTPS URLs). `capabilities` populates the pre-install confirmation
-  dialog; OpenCode still verifies the installed package's `plugin.toml` before
-  enabling it.
+  `server-write` or `network`), `configuration` (post-install configuration
+  fields; see below), `homepage`, `repository`, `icon`, `screenshots` (array of
+  HTTPS URLs). `capabilities` populates the pre-install confirmation dialog;
+  OpenCode still verifies the installed package's `plugin.toml` before enabling
+  it.
+- `configuration`: optional object with `fields` (1–20). Each field has `name`
+  (env-style identifier), `label`, optional `description`, `type`
+  (`secret` or `text`), and optional `required` (default `false`). The
+  Marketplace prompts for these fields after install and keeps a Configure
+  button. The plugin must expose a configuration RPC with the same id as its
+  plugin entry `name`; see the
+  [Marketplace plugin configuration docs](https://github.com/openplugins-io/opencode-marketplace#plugin-configuration).
+
+HTB MCP declares `HTB_TOKEN` (required) and `HTB_SESSION_COOKIE` (optional), so
+its token can be entered from the Marketplace after install.
 
 Manifests are capped at 1 MiB; unknown fields are ignored for forward
 compatibility; invalid entries are skipped with a warning while valid entries

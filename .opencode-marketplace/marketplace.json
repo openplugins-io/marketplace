@@ -81,10 +81,28 @@
       "displayName": "HTB MCP",
       "description": "MCP server for Hack The Box: machines, VPN, challenges, Sherlocks, and flags.",
       "source": "github:openplugins-io/htb-mcp",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "category": "integrations",
       "tags": ["hackthebox", "htb", "mcp", "vpn"],
       "capabilities": ["process", "network"],
+      "configuration": {
+        "fields": [
+          {
+            "name": "HTB_TOKEN",
+            "label": "HTB App Token",
+            "description": "Create an App Token in Hack The Box under Settings → App Tokens.",
+            "type": "secret",
+            "required": true
+          },
+          {
+            "name": "HTB_SESSION_COOKIE",
+            "label": "Session cookie",
+            "description": "Optional Cookie header from a signed-in app.hackthebox.com request, used when token auth is rejected.",
+            "type": "secret",
+            "required": false
+          }
+        ]
+      },
       "repository": "https://github.com/openplugins-io/htb-mcp"
     },
     {
@@ -92,7 +110,7 @@
       "displayName": "OpenPlugins Marketplace",
       "description": "Browse and install OpenCode plugins from added marketplaces inside OpenCode Desktop.",
       "source": "github:openplugins-io/opencode-marketplace",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "marketplace",
       "tags": ["marketplace", "plugins"],
       "capabilities": ["server-rpc"],
