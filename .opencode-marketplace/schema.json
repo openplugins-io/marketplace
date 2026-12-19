@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/openplugins-io/marketplace/HEAD/.opencode-marketplace/schema.json",
+  "title": "OpenCode Marketplace Manifest",
+  "description": "A federated catalog of OpenCode plugins installable with `opencode plugin add`.",
+  "type": "object",
+  "required": ["schemaVersion", "name", "owner", "plugins"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "displayName": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "owner": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "url": { "$ref": "#/$defs/httpsUrl" }
+      }
+    },
+    "homepage": { "$ref": "#/$defs/httpsUrl" },
+    "plugins": {
+      "type": "array",
+      "maxItems": 500,
+      "items": { "$ref": "#/$defs/pluginEntry" }
+    }
+  },
+  "$defs": {
+    "httpsUrl": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$"
+    },
+    "pluginEntry": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "displayName": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "source": { "type": "string", "minLength": 1 },
+        "manualInstallUrl": { "$ref": "#/$defs/httpsUrl" },
+        "version": { "type": "string" },
+        "author": { "type": "string" },
+        "category": { "type": "string" },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "homepage": { "$ref": "#/$defs/httpsUrl" },
+        "repository": { "$ref": "#/$defs/httpsUrl" },
+        "icon": { "$ref": "#/$defs/httpsUrl" },
+        "screenshots": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/httpsUrl" }
+        }
+      },
+      "oneOf": [
+        { "required": ["source"] },
+        { "required": ["manualInstallUrl"] }
+      ]
+    }
+  }
+}

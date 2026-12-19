@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/openplugins-io/marketplace/HEAD/.opencode-marketplace/schema.json",
+  "schemaVersion": 1,
+  "name": "openplugins",
+  "displayName": "OpenPlugins",
+  "description": "OpenCode plugins from openplugins-io",
+  "owner": {
+    "name": "openplugins-io",
+    "url": "https://github.com/openplugins-io"
+  },
+  "homepage": "https://github.com/openplugins-io/marketplace",
+  "plugins": [
+    {
+      "name": "opencode-autocompact",
+      "displayName": "Autocompact",
+      "description": "Automatic context compaction for OpenCode at an absolute token threshold.",
+      "source": "github:openplugins-io/opencode-autocompact",
+      "version": "0.2.0",
+      "category": "context",
+      "tags": ["compaction", "context"],
+      "repository": "https://github.com/openplugins-io/opencode-autocompact"
+    },
+    {
+      "name": "opencode-claude-memory",
+      "displayName": "Claude Memory",
+      "description": "Claude Code-compatible persistent memory for OpenCode: CLAUDE.md, rules, imports, auto memory, and /memory.",
+      "source": "github:openplugins-io/opencode-claude-memory",
+      "version": "1.3.0",
+      "category": "memory",
+      "tags": ["memory", "claude", "auto-memory"],
+      "repository": "https://github.com/openplugins-io/opencode-claude-memory"
+    },
+    {
+      "name": "opencode-ios-simulator",
+      "displayName": "iOS Simulator",
+      "description": "Claude-style iOS Simulator and Android emulator pane for OpenCode Desktop.",
+      "source": "github:openplugins-io/opencode-ios-simulator",
+      "version": "0.3.0",
+      "category": "devices",
+      "tags": ["ios", "android", "simulator", "emulator"],
+      "repository": "https://github.com/openplugins-io/opencode-ios-simulator"
+    },
+    {
+      "name": "opencode-go-usage",
+      "displayName": "OpenCode Go Usage",
+      "description": "Claude-style OpenCode Go usage viewer for OpenCode Desktop.",
+      "source": "github:openplugins-io/opencode-go-usage",
+      "version": "0.2.0",
+      "category": "usage",
+      "tags": ["usage", "limits", "opencode-go"],
+      "repository": "https://github.com/openplugins-io/opencode-go-usage"
+    },
+    {
+      "name": "opencode-discord-status",
+      "displayName": "Discord Presence",
+      "description": "Discord Rich Presence for OpenCode V2: project, model, tokens, and cost, read locally from OpenCode's SQLite database.",
+      "manualInstallUrl": "https://github.com/openplugins-io/opencode-discord-status#readme",
+      "category": "integrations",
+      "tags": ["discord", "presence"],
+      "repository": "https://github.com/openplugins-io/opencode-discord-status"
+    }
+  ]
+}
