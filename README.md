@@ -22,6 +22,7 @@ below.
 | iOS Simulator | `opencode plugin add github:openplugins-io/opencode-ios-simulator` |
 | OpenCode Go Usage | `opencode plugin add github:openplugins-io/opencode-go-usage` |
 | Discord Presence | Manual setup — see [opencode-discord-status](https://github.com/openplugins-io/opencode-discord-status#readme) |
+| OpenPlugins Marketplace | `opencode plugin add github:openplugins-io/opencode-marketplace` |
 
 You can also install any listed `source` directly with `opencode plugin add`.
 Plugins run with your user privileges; review a plugin before installing it.

@@ -58,6 +58,16 @@
       "category": "integrations",
       "tags": ["discord", "presence"],
       "repository": "https://github.com/openplugins-io/opencode-discord-status"
+    },
+    {
+      "name": "openplugins-marketplace",
+      "displayName": "OpenPlugins Marketplace",
+      "description": "Browse and install OpenCode plugins from added marketplaces inside OpenCode Desktop.",
+      "source": "github:openplugins-io/opencode-marketplace",
+      "version": "0.1.0",
+      "category": "marketplace",
+      "tags": ["marketplace", "plugins"],
+      "repository": "https://github.com/openplugins-io/opencode-marketplace"
     }
   ]
 }
