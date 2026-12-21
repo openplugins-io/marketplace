@@ -37,7 +37,7 @@
       "displayName": "Computer Use",
       "description": "Background-first macOS computer use for OpenCode Desktop with a self-contained Swift helper.",
       "source": "github:openplugins-io/opencode-computer-use",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "automation",
       "tags": ["computer-use", "macos", "automation", "accessibility", "desktop"],
       "capabilities": ["server-write"],
